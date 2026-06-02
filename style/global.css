@@ -1,0 +1,17 @@
+:root{
+  --font-family: 'Poppins','sans-serif';
+  --text: 400 1rem/1.5 var(--font-family);
+  --text-sm:400 0.875rem/1.4 var(--text-sm);
+  --text-primary:#292524;
+   --text-secondary:#57534E;
+    --text-teartiary:#8f8881;
+     --text-highlight:#e43a12;
+     --surface_primary:#ffffff;
+     --surface-secondary:#fee7d6;
+     --stroke-deafult:#d6d3d1;
+     --stroke-hightligh:#f3541c;
+     --semantic-errorr:#dc2626;
+     
+
+  
+}
