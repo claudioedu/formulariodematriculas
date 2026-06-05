@@ -13,14 +13,69 @@
 <body>
   <div id="app">
     <main>
-      <div class="main-container"></div>
+      <div class="main-container">
+    
+    </div>
+      <div class="back">
+        <img src="/img/icones/arrow-left-02.png" alt="">
+        <span>Voltar</span>
+      </div>
+      <h1>Formulário de matrícula</h1>
+      <p>Preencha os dados abaixo para matricular seu filho na escola de educação infantil Estrelas do Amanhã.</p>
+      <form method="post" enctype="multipart/form-data">
+        <fieldset class="child-info">
+          <legend>Informações da criança</legend>
+          <div class="input-wrapper">
+            <label for="fullname">Nome Completo</label>
+            <input id="fullname" name="fullname" 
+            type="text" placeholder="Qual o nome da criança?">
+          </div>
+          <div class="input-warpper">
+            <label for="birt">Data de nascimento</label>
+            <input type="date" id="birth" name="birth" lang="pt-br">
+        
+
+          </div>
+          <div class="select-wrapper">
+            <label for="gender">Sexo</label>
+            <select name="gender" id="gender">
+              <option value="female">Feminino</option>
+              <option value="male">Masculino</option>
+              <option value="NA">Prefiro não responder</option>
+            </select>
+          </div>
+          <div class="text-wrapper">
+            <label for="medical-info">Informações médicas</label>
+            <textarea name="medical-info" id="medical-info"
+            cols="30" rows="10" placeholder=" A criança possui alguma condição médica que a escola deve estar ciente?(se sim,especifique)"></textarea>
+          </div>
+          <div class="droparea-wrapper">
+            <input type="file" name="birth-file" id="birth-file">
+                <img src="/img/icones/cloud-upload.png" alt="">
+                <p>Clique aqui para <br>
+                selecionar os arquivos
+              </p>
+          </div>
+        </fieldset>
+      </form>
+
     </main>
 
   
   
 <aside>
-  <div class="aside-container"></div>
+  <div class="aside-container">
+  <header>
+    <img src="/img/logo/Frame 48095956.svg" alt="">
+    <h2>Porque cada momento de <span>
+      aprendizado
+    </span> conta</h2>
+    <p>Inscreva seu filho em nossa escola e veja-o florescer em um ambiente acolhedor, seguro e estimulante.</p>
+  </header>
+  </div>
+  <img src="/img/Illustration.svg" alt="">
 </aside>
+
 </div>
 </body>
 </html>
