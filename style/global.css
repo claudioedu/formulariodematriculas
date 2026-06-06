@@ -14,9 +14,10 @@
      --text-highlight:#e43a12;
      --surface_primary:#ffffff;
      --surface-secondary:#fee7d6;
-     --stroke-deafult:#d6d3d1;
-     --stroke-hightligh:#f3541c;
+     --stroke-default: #d6d3d1;       
+--stroke-highlight: #f3541c;     
      --semantic-errorr:#dc2626;
+     --surface-disabled:#E7E5E4;
      
 
   
@@ -35,4 +36,14 @@ h1,h2{
 img{
   max-width: 100%;
   height: auto;
+}
+.flex {
+  display: flex;
+  gap: 1rem;
+}
+.flex-1{
+  flex: 1;
+}
+.flex-2{
+  flex:2;
 }
