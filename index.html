@@ -30,7 +30,7 @@
             <input id="fullname" name="fullname" 
             type="text" placeholder="Qual o nome da criança?">
           </div>
-          <div class="input-warpper">
+          <div class="input-wrapper">
             <label for="birth">Data de nascimento</label>
             <input type="date" id="birth" name="birth" lang="pt-BR">
         
@@ -101,6 +101,104 @@
   </div>
 
 </fieldset>
+<fieldset class="guardian">
+  <div class="input-wrapper">
+    <label for="guardian">Nome do Responsável</label>
+    <input type="text" id="guardian" name="guardian">
+    <small>Principal Responsável legal e contato de emergência</small>
+
+  </div>
+  <div class="input-wrapper">
+    <label for="phone">Telefone</label>
+    <input type="text" id="phone" name="phone" placeholder="(99)99999999">
+  </div>
+  <div class="input-wrap">
+    <label for="mail">Email</label>
+    <input type="email" name="mail" id="mail" required>
+    <div class="error">
+      <img src="/img/icones/alert-circle.svg" alt="">
+      <span>Insira um e-mail válido</span>
+    </div>
+  </div>
+
+</fieldset>
+<fieldset class="enroll-options">
+  <
+  <legend>Opções de Matricula</legend>
+
+  <div class="input-wrapper">
+    <label >Selecione o turno de estudo </label>
+    <div class="radio-wrapper">
+      <div class="radio-inner">
+        <div class="radio-image"></div>
+        <input type="radio" name="study-shift" value="morning" id="morning">
+        <img src="/img/icones/sun-cloud-02.svg" alt="">
+        <label for="morning">Manhã</label>
+      </div>
+
+      <div class="radio-inner">
+        <div class="radio-image"></div>
+        <input type="radio" name="study-shift" value="evening" id="evening">
+        <img src="/img/icones/sun-02.svg" alt="">
+        <label for="evening">Tarde</label>
+      </div>
+    </div>
+    <div class="input-wrapper">
+      <label>Em qual esporte você gostaria de inscrever seu filho?</label>
+      <div class="radio-wrapper">
+        <div class="radio-inner">
+          <div class="radio-image"></div>
+          <input type="radio" name="sport" id="football">
+          <img src="/img/icones/football.png" alt="">
+          <label for="football">Futebol</label>
+        </div>
+
+        <div class="radio-inner">
+          <div class="radio-image"></div>
+          <input type="radio" name="sport" id="basketball">
+          <img src="/img/icones/basketball-02.png" alt="">
+          <label for="basketball">Basquete</label>
+        </div>
+
+        <div class="radio-inner">
+          <div class="radio-image"></div>
+          <input type="radio" name="sport" id="swimming">
+          <img src="/img/icones/swimming.png" alt="">
+          <label for="swimming">Natação</label>
+        </div>
+
+        <div class="radio-inner">
+          <div class="radio-image"></div>
+          <input type="radio" name="sport" id="yoga">
+          <img src="/img/icones/yoga.png" alt="">
+          <label for="yoga">Yoga</label>
+        </div>
+
+        <div class="radio-inner">
+          <div class="radio-image"></div>
+          <input type="radio" name="sport" id="volleyball">
+          <img src="/img/icones/volleyball.png" alt="">
+          <label for="volleyball">Volei</label>
+        </div>
+
+        <div class="radio-inner">
+          <div class="radio-image"></div>
+          <input type="radio" name="sport" id="boxing">
+          <img src="/img/icones/boxing-glove-01.png" alt="">
+          <label for="boxing">Boxe</label>
+        </div>
+      </div>
+    </div>
+
+</fieldset>
+<div class="terms-wrapper input-wapper checkbox-wrapper">
+    <div class="checkbox-image"></div>
+    <input type="checkbox" name="terms" id="terms">
+    <label for="terms">
+      Declaro que li e concordo com os <strong> Termos e Condições </strong>e com a <strong> Política de Privacidade </strong> da escola Estrela do Amanhã. 
+    </label>
+  </div>
+
       </form>
 
     </main>
